@@ -18,6 +18,10 @@ The dataset contains over **50,000 restaurant records** with features such as ra
 * Jupyter Notebook
 
 ---
+##  Notebook
+
+Explore the full working notebook on Kaggle:  
+https://www.kaggle.com/code/shaikfathima148/notebookb92ccbff33
 
 ##  Key Steps Performed
 
@@ -54,4 +58,4 @@ The dataset used in this project is publicly available and commonly used for dat
 
 ## 👤 Author
 
-**Shaik Fathima** can i add this in readme 
+**Shaik Fathima** 
